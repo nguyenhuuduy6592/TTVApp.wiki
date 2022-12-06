@@ -29,3 +29,8 @@ TTV.exe {user_id} {token} {story_id} {story_name}
 The last parameter is the file name when all the content is downloaded.
 If you want to use the story name from TTV, please set it to "no".
 If you need to save with a custom file name, please input it without space.
+
+## Convert to EPUB
+- The output html file will be saved into the same folder as TTV.exe
+- Use online service: https://convertio.co/html-epub/ to convert from html to epub.
+- Use calibre to edit epub meta data
